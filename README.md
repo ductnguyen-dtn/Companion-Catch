@@ -6,7 +6,10 @@ fall in her kitchen and volunteering at a senior home.
 
 Winner, Congressional App Challenge.
 
-![Pose tracking during a staged fall](media/fall-demo.gif)
+![The app detecting a staged fall and showing an alert](media/app-fall-alert.gif)
+
+The app labels the fall as sitting at first, then shows the alert about two seconds
+later.
 
 ## How it works
 
@@ -24,6 +27,17 @@ When it detects a fall, a pop-up appears on the same computer.
 `Inference.py` is a separate experiment. It feeds pose landmarks to an LSTM that
 labels motion as fall, sit or walk. The desktop app does not use it, and the trained
 weights (`model.pt`) are not in this repo, so it will not give useful results as is.
+
+### Ignore area
+
+Here the bed is marked as an ignore area, so lying down on it does not set off an
+alert (2x speed):
+
+![Drawing an ignore area over a bed](media/app-ignore-area.gif)
+
+### Pose tracking
+
+![Pose tracking during a staged fall](media/fall-demo.gif)
 
 ## Results on the sample clips
 
