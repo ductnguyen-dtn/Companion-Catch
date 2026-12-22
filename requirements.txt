@@ -1,0 +1,11 @@
+# Python 3.9
+mediapipe==0.10.21
+opencv-python==4.8.1.78
+numpy<2
+PyQt5==5.15.10
+wxPython
+
+# Only needed for Inference.py
+torch
+tqdm
+tensorboard
